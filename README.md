@@ -1,4 +1,4 @@
-# AI Songwriting Assistant (LyricSmith)
+# AI Songwriting Assistant (LyricLy - By AI)
 
 A complete backend API system that generates original song lyrics using advanced AI. Create, refine, and perfect songs based on your desired genre, vibe, theme, and style.
 
