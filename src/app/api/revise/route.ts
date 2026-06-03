@@ -29,13 +29,12 @@ async function reviseHandler(
     }
 
     // Parse current lyrics from DB, fall back to client provided payload
-    let currentLyrics: any = data.lyrics;
+    let currentLyrics: any;
     try {
-      if (songData.lyricsJson) {
-        currentLyrics = JSON.parse(songData.lyricsJson);
-      }
+      currentLyrics = songData.lyricsJson ? JSON.parse(songData.lyricsJson) : data.lyrics;
     } catch (error) {
       console.error('Failed to parse song lyrics from DB, using request body:', error);
+      currentLyrics = data.lyrics;
     }
 
     // Parse metadata for genre/vibe/theme context
