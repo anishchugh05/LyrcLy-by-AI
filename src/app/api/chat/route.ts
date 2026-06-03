@@ -8,7 +8,7 @@ const openai = new OpenAI({
 
 export async function POST(request: NextRequest) {
   try {
-    const { message, context } = await request.json();
+    const { message, context } = JSON.parse(await request.text());
 
     if (!message) {
       return createErrorResponse('Message is required', 400, 'MISSING_MESSAGE');
