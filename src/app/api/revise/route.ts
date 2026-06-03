@@ -103,7 +103,7 @@ async function reviseHandler(
     // Apply the revision to the lyrics
     const revisedLyrics: any = { ...currentLyrics };
 
-    if (normalizedTarget && revisionResult.revisedSection) {
+    if (normalizedTarget && revisionResult?.revisedSection) {
       revisedLyrics[normalizedTarget] = revisionResult.revisedSection;
     }
 

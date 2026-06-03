@@ -26,7 +26,7 @@ export async function POST(request: NextRequest) {
       max_tokens: 500,
     });
 
-    const reply = completion.choices[0]?.message?.content || 'I could not generate a response.';
+    const reply = completion.choices?.[0]?.message?.content ?? 'I could not generate a response.';
 
     return createSuccessResponse({ reply });
   } catch (error) {
