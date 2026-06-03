@@ -148,6 +148,10 @@ async function reviseHandler(
         songId: data.songId,
         revisionType: data.revisionType,
         targetSection: data.target,
+        lastRevised: new Date().toISOString(),
+        revisionCount: (metadata.revisionCount || 0) + 1
+      }
+    });
         timestamp: new Date().toISOString()
       }
     });
