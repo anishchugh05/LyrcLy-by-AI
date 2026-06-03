@@ -30,7 +30,7 @@ async function previewVoiceHandler(
 ): Promise<NextResponse> {
   void _context;
   const { artistStyle } = data;
-  const duration = Math.min(data.duration ?? DEFAULT_PREVIEW_DURATION, Math.min(DEFAULT_PREVIEW_DURATION, MAX_PREVIEW_DURATION));
+  const duration = Math.min(data.duration ?? DEFAULT_PREVIEW_DURATION, MAX_PREVIEW_DURATION);
 
   // Additional strict rate limit for previews
   try {
